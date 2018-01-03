@@ -4,3 +4,4 @@
 
 Criterios de aceptación:    
 Se mostrarán los menú locales de acuerdo a las ubicaciones de los consumidores.
+Los menu especiales nacionales mostrarán su precio incluyendo el IVA.
